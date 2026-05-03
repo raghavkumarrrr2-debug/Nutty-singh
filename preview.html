@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nutty Singh – Paradise Nuts Chatbot Preview</title>
+
+  <!-- Google Fonts preconnect -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- ══ Nutty Singh Chatbot Styles ══ -->
+  <style>
+/* ══ PAGE STYLES (not part of widget) ══ */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Nunito+Sans:wght@400;500;600;700&display=swap');
+
+body {
+  font-family: 'Nunito Sans', sans-serif;
+  background: #F7EFE0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  color: #3A1A06;
+}
+
+.preview-header {
+  text-align: center;
+  margin-bottom: 40px;
+  max-width: 560px;
+}
+.preview-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+.preview-logo-icon {
+  width: 48px;
+  height: 57px;
+  background: linear-gradient(145deg, #6B3318, #3A1A06);
+  border-radius: 50% 50% 55% 55% / 60% 60% 45% 45%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.preview-logo-icon svg { width: 22px; height: 28px; color: #EDD5A3; }
+.preview-logo h1 {
+  font-family: 'Lora', Georgia, serif;
+  font-size: 28px;
+  font-weight: 700;
+  color: #3A1A06;
+  line-height: 1;
+}
+.preview-logo p { font-size: 13px; color: #9A7558; margin-top: 2px; }
+
+.preview-tagline {
+  font-size: 16px;
+  color: #6B3318;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+.preview-note {
+  display: inline-block;
+  background: #EDD5A3;
+  border: 1.5px solid #C8943C;
+  border-radius: 8px;
+  padding: 8px 16px;
+  font-size: 13px;
+  color: #3A1A06;
+  font-weight: 600;
+}
+
+.preview-features {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 24px;
+  max-width: 600px;
+}
+.preview-feature-pill {
+  background: white;
+  border: 1px solid rgba(107,51,24,0.15);
+  border-radius: 20px;
+  padding: 7px 14px;
+  font-size: 12.5px;
+  color: #6B3318;
+  font-weight: 600;
+  box-shadow: 0 2px 8px rgba(58,26,6,0.08);
+}
+
+.preview-footer {
+  margin-top: 48px;
+  text-align: center;
+  font-size: 12px;
+  color: #9A7558;
+  max-width: 560px;
+  line-height: 1.7;
+}
+.preview-footer code {
+  background: #EDD5A3;
+  padding: 2px 8px;
+  border-radius: 4px;
+  font-size: 11.5px;
+  color: #3A1A06;
+  font-family: 'Courier New', monospace;
+}
+
+/* ══ Nutty Singh Widget Styles (inlined for single-file preview) ══ */
+</style>
+
+  <style>
+/* ═══════════════════════════════════════════════════════════════════
+   Nutty Singh – Paradise Nuts Chatbot Widget Styles
+   Prefix: ns-chatbot-  (fully isolated)
+═══════════════════════════════════════════════════════════════════ */
+@import url('https://fonts.googleapis.com/css2?family=Lora:wght@600;700&family=Nunito+Sans:wght@400;500;600;700&display=swap');
+
+:root{--ns-brown-deep:#3A1A06;--ns-brown-rich:#6B3318;--ns-brown-mid:#8B4A24;--ns-brown-soft:#A86337;--ns-gold:#C8943C;--ns-gold-light:#E8BE7A;--ns-almond:#EDD5A3;--ns-almond-light:#F7ECD8;--ns-cream:#FAF4EA;--ns-cream-deep:#F2E8D6;--ns-green:#6B8C6F;--ns-green-light:#A8C5AA;--ns-text-dark:#2C1507;--ns-text-mid:#6B3318;--ns-text-muted:#9A7558;--ns-white:#FFFFFF;--ns-shadow-warm:0 8px 40px rgba(58,26,6,.18);--ns-shadow-deep:0 16px 56px rgba(58,26,6,.28);--ns-radius-panel:20px;--ns-radius-msg:16px;--ns-radius-chip:24px;--ns-font-brand:'Lora',Georgia,serif;--ns-font-chat:'Nunito Sans',-apple-system,BlinkMacSystemFont,sans-serif;--ns-z-widget:2147483640;--ns-panel-w:380px;--ns-panel-h:560px}
+#ns-chatbot-widget *,#ns-chatbot-widget *::before,#ns-chatbot-widget *::after{box-sizing:border-box;margin:0;padding:0;font-family:var(--ns-font-chat);-webkit-font-smoothing:antialiased}
+#ns-chatbot-widget{position:fixed;bottom:28px;right:28px;z-index:var(--ns-z-widget);display:flex;flex-direction:column;align-items:flex-end;gap:14px}
+.ns-chatbot-launcher{width:62px;height:74px;background:linear-gradient(145deg,var(--ns-brown-rich),var(--ns-brown-deep));border:none;border-radius:50% 50% 55% 55% / 60% 60% 45% 45%;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 24px rgba(58,26,6,.35),0 2px 8px rgba(58,26,6,.2);transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s ease;position:relative;overflow:visible;flex-shrink:0}
+.ns-chatbot-launcher::before{content:'';position:absolute;inset:-3px;border-radius:50% 50% 55% 55% / 60% 60% 45% 45%;background:linear-gradient(145deg,var(--ns-gold),var(--ns-gold-light));z-index:-1;opacity:0;transition:opacity .25s ease}
+.ns-chatbot-launcher:hover{transform:scale(1.07) translateY(-2px);box-shadow:0 10px 32px rgba(58,26,6,.4),0 4px 12px rgba(58,26,6,.25)}
+.ns-chatbot-launcher:hover::before{opacity:.7}
+.ns-chatbot-launcher:focus-visible{outline:3px solid var(--ns-gold);outline-offset:4px}
+.ns-chatbot-launcher:active{transform:scale(.97)}
+.ns-chatbot-launcher svg{width:30px;height:36px;color:var(--ns-almond);filter:drop-shadow(0 1px 3px rgba(0,0,0,.3));transition:transform .25s ease,opacity .2s ease}
+.ns-chatbot-launcher.ns-open svg{transform:rotate(20deg) scale(.85);opacity:.7}
+.ns-chatbot-launcher::after{content:'';position:absolute;inset:-8px;border-radius:50% 50% 55% 55% / 60% 60% 45% 45%;border:2px solid var(--ns-gold);opacity:0;animation:ns-pulse-ring 3s ease-out infinite}
+@keyframes ns-pulse-ring{0%{transform:scale(.95);opacity:.5}60%{transform:scale(1.12);opacity:0}100%{transform:scale(1.12);opacity:0}}
+.ns-chatbot-launcher.ns-open::after{animation:none}
+.ns-chatbot-launcher-tooltip{position:absolute;right:calc(100% + 12px);top:50%;transform:translateY(-50%);background:var(--ns-brown-deep);color:var(--ns-almond);font-family:var(--ns-font-chat);font-size:12px;font-weight:600;padding:6px 12px;border-radius:8px;white-space:nowrap;box-shadow:0 4px 12px rgba(58,26,6,.25);pointer-events:none;opacity:1;transition:opacity .3s ease}
+.ns-chatbot-launcher-tooltip::after{content:'';position:absolute;left:100%;top:50%;transform:translateY(-50%);border:5px solid transparent;border-left-color:var(--ns-brown-deep)}
+.ns-chatbot-launcher.ns-open .ns-chatbot-launcher-tooltip,.ns-chatbot-launcher:hover .ns-chatbot-launcher-tooltip{opacity:0}
+.ns-chatbot-panel{width:var(--ns-panel-w);height:var(--ns-panel-h);background:var(--ns-cream);border-radius:var(--ns-radius-panel);box-shadow:var(--ns-shadow-deep);display:flex;flex-direction:column;overflow:hidden;border:1px solid rgba(200,148,60,.2);opacity:0;transform:translateY(20px) scale(.95);transform-origin:bottom right;pointer-events:none;transition:opacity .3s cubic-bezier(.16,1,.3,1),transform .3s cubic-bezier(.16,1,.3,1)}
+.ns-chatbot-panel.ns-visible{opacity:1;transform:translateY(0) scale(1);pointer-events:all}
+.ns-chatbot-header{background:linear-gradient(135deg,var(--ns-brown-deep) 0%,var(--ns-brown-rich) 55%,var(--ns-brown-mid) 100%);padding:16px 16px 14px;display:flex;align-items:center;justify-content:space-between;flex-shrink:0;position:relative;overflow:hidden}
+.ns-chatbot-header::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,transparent,var(--ns-gold-light),var(--ns-gold),var(--ns-gold-light),transparent)}
+.ns-chatbot-header-left{display:flex;align-items:center;gap:11px;position:relative}
+.ns-chatbot-avatar{width:42px;height:50px;background:linear-gradient(145deg,var(--ns-gold-light),var(--ns-gold));border-radius:50% 50% 55% 55% / 60% 60% 45% 45%;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 3px 12px rgba(0,0,0,.2);border:1.5px solid rgba(255,255,255,.2)}
+.ns-chatbot-avatar svg{width:20px;height:24px;color:var(--ns-brown-deep)}
+.ns-chatbot-header-info{display:flex;flex-direction:column;gap:2px}
+.ns-chatbot-name{font-family:var(--ns-font-brand);font-size:16px;font-weight:700;color:var(--ns-white);line-height:1.2;letter-spacing:.01em}
+.ns-chatbot-subtitle{font-size:11px;font-weight:500;color:var(--ns-gold-light);letter-spacing:.04em;text-transform:uppercase}
+.ns-chatbot-status{display:flex;align-items:center;gap:5px;margin-top:2px}
+.ns-chatbot-status-dot{width:7px;height:7px;border-radius:50%;background:var(--ns-green-light);box-shadow:0 0 0 2px rgba(168,197,170,.3);animation:ns-status-pulse 2.5s ease-in-out infinite}
+@keyframes ns-status-pulse{0%,100%{opacity:1}50%{opacity:.5}}
+.ns-chatbot-status-text{font-size:10px;color:var(--ns-green-light);font-weight:600;letter-spacing:.02em}
+.ns-chatbot-header-actions{display:flex;gap:6px;position:relative}
+.ns-chatbot-header-btn{width:30px;height:30px;border-radius:50%;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);color:rgba(255,255,255,.8);font-size:16px;font-weight:400;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:background .2s ease,color .2s ease;backdrop-filter:blur(4px)}
+.ns-chatbot-header-btn:hover{background:rgba(255,255,255,.2);color:var(--ns-white)}
+.ns-chatbot-header-btn:focus-visible{outline:2px solid var(--ns-gold-light);outline-offset:2px}
+.ns-chatbot-messages{flex:1;overflow-y:auto;padding:16px 14px 10px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--ns-almond) transparent}
+.ns-chatbot-messages::-webkit-scrollbar{width:4px}
+.ns-chatbot-messages::-webkit-scrollbar-track{background:transparent}
+.ns-chatbot-messages::-webkit-scrollbar-thumb{background:var(--ns-almond);border-radius:4px}
+.ns-chatbot-date-chip{text-align:center;font-size:10px;color:var(--ns-text-muted);font-weight:600;letter-spacing:.06em;text-transform:uppercase;margin:4px 0 2px}
+.ns-chatbot-msg-row{display:flex;align-items:flex-end;gap:8px;animation:ns-msg-in .3s cubic-bezier(.16,1,.3,1) both}
+@keyframes ns-msg-in{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+.ns-chatbot-msg-row.ns-bot{justify-content:flex-start}
+.ns-chatbot-msg-row.ns-user{justify-content:flex-end}
+.ns-chatbot-msg-avatar{width:26px;height:31px;border-radius:50% 50% 55% 55% / 60% 60% 45% 45%;background:linear-gradient(145deg,var(--ns-brown-mid),var(--ns-brown-deep));display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-bottom:2px}
+.ns-chatbot-msg-avatar svg{width:11px;height:13px;color:var(--ns-almond)}
+.ns-chatbot-bubble{max-width:82%;padding:10px 14px;border-radius:var(--ns-radius-msg);font-size:13.5px;line-height:1.6;color:var(--ns-text-dark);word-wrap:break-word}
+.ns-chatbot-msg-row.ns-bot .ns-chatbot-bubble{background:var(--ns-white);border:1px solid var(--ns-cream-deep);border-bottom-left-radius:4px;box-shadow:0 1px 6px rgba(58,26,6,.07);color:var(--ns-text-dark)}
+.ns-chatbot-msg-row.ns-user .ns-chatbot-bubble{background:linear-gradient(135deg,var(--ns-brown-rich),var(--ns-brown-mid));color:var(--ns-white);border-bottom-right-radius:4px;box-shadow:0 2px 10px rgba(107,51,24,.3)}
+.ns-chatbot-bubble a{color:var(--ns-gold);font-weight:600;text-decoration:none;border-bottom:1px dotted var(--ns-gold);transition:color .2s,border-color .2s}
+.ns-chatbot-bubble a:hover{color:var(--ns-brown-rich);border-color:var(--ns-brown-rich)}
+.ns-chatbot-bubble strong{font-weight:700}
+.ns-chatbot-bubble em{font-style:italic}
+.ns-chatbot-timestamp{font-size:10px;color:var(--ns-text-muted);margin-top:3px;padding:0 4px;align-self:flex-end}
+.ns-chatbot-msg-row.ns-user .ns-chatbot-timestamp{text-align:right}
+.ns-chatbot-welcome-card{background:linear-gradient(135deg,var(--ns-almond-light),var(--ns-cream-deep));border:1px solid var(--ns-almond);border-radius:14px;padding:14px 16px;text-align:center;animation:ns-msg-in .4s cubic-bezier(.16,1,.3,1) both}
+.ns-chatbot-welcome-card .ns-wc-icon{font-size:28px;line-height:1;margin-bottom:6px;display:block}
+.ns-chatbot-welcome-card .ns-wc-title{font-family:var(--ns-font-brand);font-size:15px;font-weight:700;color:var(--ns-brown-deep);margin-bottom:4px}
+.ns-chatbot-welcome-card .ns-wc-body{font-size:12.5px;color:var(--ns-text-mid);line-height:1.5}
+.ns-chatbot-typing{display:flex;align-items:flex-end;gap:8px;animation:ns-msg-in .3s ease both}
+.ns-chatbot-typing-bubble{background:var(--ns-white);border:1px solid var(--ns-cream-deep);border-bottom-left-radius:4px;border-radius:var(--ns-radius-msg);padding:12px 16px;display:flex;gap:5px;align-items:center;box-shadow:0 1px 6px rgba(58,26,6,.07)}
+.ns-chatbot-typing-dot{width:7px;height:7px;border-radius:50%;background:var(--ns-brown-soft);animation:ns-typing-bounce 1.4s ease-in-out infinite}
+.ns-chatbot-typing-dot:nth-child(2){animation-delay:.2s}
+.ns-chatbot-typing-dot:nth-child(3){animation-delay:.4s}
+@keyframes ns-typing-bounce{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-5px);opacity:1}}
+.ns-chatbot-quick-replies{padding:8px 14px 4px;display:flex;gap:7px;flex-wrap:wrap;flex-shrink:0;border-top:1px solid var(--ns-cream-deep);background:var(--ns-cream)}
+.ns-chatbot-chip{background:var(--ns-almond-light);border:1.5px solid var(--ns-almond);color:var(--ns-brown-rich);font-family:var(--ns-font-chat);font-size:11.5px;font-weight:600;padding:5px 11px;border-radius:var(--ns-radius-chip);cursor:pointer;white-space:nowrap;transition:background .18s ease,border-color .18s ease,transform .15s ease,color .18s ease;letter-spacing:.01em}
+.ns-chatbot-chip:hover{background:var(--ns-almond);border-color:var(--ns-brown-soft);color:var(--ns-brown-deep);transform:translateY(-1px)}
+.ns-chatbot-chip:focus-visible{outline:2px solid var(--ns-gold);outline-offset:2px}
+.ns-chatbot-quick-replies:empty{display:none}
+.ns-chatbot-input-area{display:flex;align-items:center;gap:9px;padding:10px 14px 12px;background:var(--ns-white);border-top:1px solid var(--ns-cream-deep);flex-shrink:0}
+.ns-chatbot-input{flex:1;border:1.5px solid var(--ns-almond);border-radius:24px;padding:9px 16px;font-family:var(--ns-font-chat);font-size:13.5px;color:var(--ns-text-dark);background:var(--ns-almond-light);outline:none;transition:border-color .2s ease,background .2s ease,box-shadow .2s ease;caret-color:var(--ns-brown-rich)}
+.ns-chatbot-input::placeholder{color:var(--ns-text-muted);font-style:italic}
+.ns-chatbot-input:focus{border-color:var(--ns-brown-soft);background:var(--ns-white);box-shadow:0 0 0 3px rgba(107,51,24,.08)}
+.ns-chatbot-send{width:40px;height:40px;flex-shrink:0;border-radius:50%;background:linear-gradient(135deg,var(--ns-brown-rich),var(--ns-brown-deep));border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:transform .2s cubic-bezier(.34,1.56,.64,1),box-shadow .2s ease,opacity .2s;box-shadow:0 3px 10px rgba(58,26,6,.25)}
+.ns-chatbot-send:hover:not(:disabled){transform:scale(1.1);box-shadow:0 5px 16px rgba(58,26,6,.35)}
+.ns-chatbot-send:active:not(:disabled){transform:scale(.95)}
+.ns-chatbot-send:disabled{opacity:.45;cursor:not-allowed}
+.ns-chatbot-send:focus-visible{outline:2px solid var(--ns-gold);outline-offset:2px}
+.ns-chatbot-send svg{width:17px;height:17px;color:var(--ns-almond);transform:translateX(1px)}
+.ns-chatbot-footer{text-align:center;font-size:10px;color:var(--ns-text-muted);padding:5px 14px 8px;background:var(--ns-white);letter-spacing:.04em;flex-shrink:0;border-top:1px solid var(--ns-cream-deep)}
+.ns-chatbot-footer span{color:var(--ns-gold);font-weight:700}
+.ns-sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:480px){#ns-chatbot-widget{bottom:0;right:0;gap:0;width:100%;align-items:flex-end}.ns-chatbot-launcher{margin:0 18px 18px 0}.ns-chatbot-panel{width:100vw;height:100svh;border-radius:0;border:none;transform:translateY(100%)}.ns-chatbot-panel.ns-visible{transform:translateY(0)}.ns-chatbot-launcher-tooltip{display:none}}
+@media(prefers-reduced-motion:reduce){.ns-chatbot-panel,.ns-chatbot-launcher,.ns-chatbot-msg-row,.ns-chatbot-welcome-card,.ns-chatbot-typing-dot{animation:none!important;transition:opacity .2s ease!important}.ns-chatbot-launcher::after{animation:none!important}.ns-chatbot-status-dot{animation:none!important}}
+  </style>
+</head>
+<body>
+
+<!-- ══ Page Content ══ -->
+<div class="preview-header">
+  <div class="preview-logo">
+    <div class="preview-logo-icon">
+      <svg viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M32 6C22 16 14 28 14 40c0 11 8 18 18 18s18-7 18-18C50 28 42 16 32 6Z" fill="currentColor"/>
+        <path d="M32 14c-6 8-10 17-10 26" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.65"/>
+      </svg>
+    </div>
+    <div>
+      <h1>Paradise Nuts</h1>
+      <p>Pure Bliss in Every Bite</p>
+    </div>
+  </div>
+  <p class="preview-tagline">
+    Meet <strong>Nutty Singh</strong> — your Paradise Nuts chatbot assistant.<br>
+    Click the almond button in the bottom-right corner to start chatting!
+  </p>
+  <div class="preview-note">🌰 Try clicking the almond launcher button →</div>
+  <div class="preview-features">
+    <span class="preview-feature-pill">🛒 Product Discovery</span>
+    <span class="preview-feature-pill">📦 Bulk Orders</span>
+    <span class="preview-feature-pill">🎁 Gift Hampers</span>
+    <span class="preview-feature-pill">📞 Contact Info</span>
+    <span class="preview-feature-pill">✅ Quality Assurance</span>
+    <span class="preview-feature-pill">🚚 Delivery Info</span>
+    <span class="preview-feature-pill">↩️ Returns Policy</span>
+    <span class="preview-feature-pill">📍 Location</span>
+  </div>
+</div>
+
+<div class="preview-footer">
+  <strong>Embed snippet for Paradise Nuts website:</strong><br><br>
+  <code>&lt;link rel="stylesheet" href="/chatbot/nutty-singh.css" /&gt;</code><br>
+  <code>&lt;script src="/chatbot/knowledge-base.js" defer&gt;&lt;/script&gt;</code><br>
+  <code>&lt;script src="/chatbot/nutty-singh.js" defer&gt;&lt;/script&gt;</code><br><br>
+  Place files in <code>/public/chatbot/</code> in your Vercel project.
+</div>
+
+<!-- ══ Nutty Singh Chatbot ══ -->
+<script>
+/* ── Knowledge Base ── */
+window.NUTTY_KNOWLEDGE_BASE=[{id:'greeting',weight:10,patterns:['hello','hi ','hey','namaste','good morning','good afternoon','good evening','howdy','greetings','hola','start','help me'],answer:"Namaste! 🙏 I'm <strong>Nutty Singh</strong>, your Paradise Nuts assistant.<br><br>I can help you with products, ordering, quality, gifting, contact details and more. What would you like to know today?"},{id:'all-products',weight:9,patterns:['what do you sell','what do you offer','what products','all products','product range','product list','your products','range of products','collection','what have you got','what is available','show me','catalogue'],answer:"Paradise Nuts offers a premium range of dry fruits and nuts 🌰<br><br><strong>🥜 Nuts</strong><br>&nbsp;• Almonds &nbsp;• Cashews &nbsp;• Pistachios<br><br><strong>🍇 Dried Fruits</strong><br>&nbsp;• Figs &nbsp;• Raisins<br><br>All sourced directly from the finest farms for maximum freshness and nutrition.<br><br>👉 <a href='https://paradise-nuts.vercel.app/catalog.html' target='_blank'>Browse the full Shop</a>"},{id:'almonds',weight:8,patterns:['almond','badam'],answer:"Yes! 🌰 Paradise Nuts stocks <strong>premium almonds</strong> sourced directly from the finest farms.<br><br>Our almonds are 100% authentic, farm-fresh, and carefully packaged to preserve maximum nutrients.<br><br>👉 <a href='https://paradise-nuts.vercel.app/catalog.html?category=Nuts' target='_blank'>Shop Almonds</a>"},{id:'cashews',weight:8,patterns:['cashew','kaju'],answer:"Absolutely! 🥜 We carry <strong>premium cashews</strong> at Paradise Nuts — crisp, naturally rich, and sourced from top farms globally.<br><br>👉 <a href='https://paradise-nuts.vercel.app/catalog.html?category=Nuts' target='_blank'>Shop Cashews</a>"},{id:'pistachios',weight:8,patterns:['pistachio','pista'],answer:"Yes! 🫚 Paradise Nuts carries <strong>premium pistachios</strong> — hand-selected from the finest sources for superior taste and quality.<br><br>👉 <a href='https://paradise-nuts.vercel.app/catalog.html?category=Nuts' target='_blank'>Shop Pistachios</a>"},{id:'walnuts',weight:8,patterns:['walnut','akhrot'],answer:"Walnuts are part of Paradise Nuts' premium dry-fruit family 🌰<br><br>For the most up-to-date stock availability, please visit our shop or contact us directly.<br><br>👉 <a href='https://paradise-nuts.vercel.app/catalog.html?category=Nuts' target='_blank'>Browse Nuts</a> &nbsp;|&nbsp; <a href='https://paradise-nuts.vercel.app/contact.html' target='_blank'>Contact Us</a>"},{id:'figs',weight:8,patterns:['fig','anjeer'],answer:"Yes! 🫐 We offer <strong>premium dried figs</strong> — naturally sweet, highly nutritious, and sourced from quality farms.<br><br>👉 <a href='https://paradise-nuts.vercel.app/catalog.html?category=Dried+Fruits' target='_blank'>Shop Dried Fruits</a>"},{id:'raisins',weight:8,patterns:['raisin','kishmish','dried grape','sultana'],answer:"Yes! 🍇 Paradise Nuts stocks <strong>sun-dried raisins</strong> full of natural sweetness and flavour.<br><br>👉 <a href='https://paradise-nuts.vercel.app/catalog.html?category=Dried+Fruits' target='_blank'>Shop Dried Fruits</a>"},{id:'dried-fruits',weight:7,patterns:['dried fruit','dry fruit','dryfruit'],answer:"Paradise Nuts specialises in <strong>premium dried fruits</strong> 🌿<br><br>Our dried-fruit range includes figs, raisins, and more — all sourced from the finest farms globally.<br><br>👉 <a href='https://paradise-nuts.vercel.app/catalog.html?category=Dried+Fruits' target='_blank'>Explore Dried Fruits</a>"},{id:'quality',weight:8,patterns:['quality','authentic','original','genuine','pure','fresh','natural','organic','farm fresh','sourcing','source','trustworthy','safe','certified','guarantee'],answer:"Quality is at the heart of everything we do at Paradise Nuts ✨<br><br>✅ <strong>100% Authentic</strong> — Uncompromising quality with rigorous sourcing standards<br>🌾 <strong>Farm Fresh</strong> — Delivered straight from farms to preserve maximum nutrients<br>🔒 <strong>Secure Platform</strong> — Shop with absolute peace of mind on our encrypted platform<br><br>We source only the finest premium dry fruits and nuts globally — no shortcuts, no compromises."},{id:'packaging',weight:7,patterns:['packag','packed','packing','seal','sealed','container','box','bag','wrapper'],answer:"Paradise Nuts products are carefully packaged to preserve freshness, nutrients, and natural flavour 📦<br><br>Our packaging is designed to maintain farm-fresh quality from source right to your doorstep. For specific packaging details or bulk packaging enquiries, reach out to us at <strong>info@paradisenuts.com</strong>."},{id:'order',weight:8,patterns:['how to order','place an order','place order','how do i buy','how can i buy','ordering process','steps to order','how to purchase','checkout','add to cart'],answer:"Ordering from Paradise Nuts is simple 🛒<br><br><strong>1.</strong> Visit the <a href='https://paradise-nuts.vercel.app/catalog.html' target='_blank'>Shop</a><br><strong>2.</strong> Browse our premium nuts & dried fruits<br><strong>3.</strong> Add your favourites to the cart<br><strong>4.</strong> Proceed to secure checkout<br><br>Need help? Call <strong>+91-98765-43210</strong> or email <strong>info@paradisenuts.com</strong>"},{id:'buy',weight:6,patterns:[' buy ',' buy?','purchase','i want to buy','want to order','interested in buying','want to purchase'],answer:"You can browse and buy directly from our online shop 🛒<br><br>👉 <a href='https://paradise-nuts.vercel.app/catalog.html' target='_blank'>Visit the Paradise Nuts Shop</a><br><br>If you need any assistance, contact us at <strong>info@paradisenuts.com</strong> or <strong>+91-98765-43210</strong>."},{id:'contact',weight:9,patterns:['contact','reach',' call ','phone','email','mail','message','get in touch','customer support','customer care','helpline','speak to','talk to'],answer:"Here's how to reach Paradise Nuts 📞<br><br>📍 <strong>Address:</strong> Sector 11 GT Road, Panipat, Haryana<br>📞 <strong>Phone:</strong> +91-98765-43210<br>📧 <strong>Email:</strong> info@paradisenuts.com<br>🌐 <strong>Website:</strong> <a href='https://paradise-nuts.vercel.app' target='_blank'>paradise-nuts.vercel.app</a><br><br>Or use our <a href='https://paradise-nuts.vercel.app/contact.html' target='_blank'>Contact Form</a> — we'll get back to you shortly!"},{id:'location',weight:9,patterns:['location','address','where are you','situated','based in','panipat','haryana','head office','office','store location','shop address','where is paradise'],answer:"Paradise Nuts is headquartered at 📍<br><br><strong>Sector 11 GT Road, Panipat, Haryana</strong><br><br>📞 <strong>+91-98765-43210</strong><br>📧 <strong>info@paradisenuts.com</strong><br><br>You can also reach us via our <a href='https://paradise-nuts.vercel.app/contact.html' target='_blank'>Contact Page</a>."},{id:'bulk',weight:8,patterns:['bulk','wholesale','large order','large quantity','big order','corporate order','trade','b2b','resell','reseller','distributor'],answer:"Interested in bulk or wholesale orders? 📦 We'd love to help!<br><br>For bulk enquiries please contact our team directly:<br><br>📞 <strong>Phone:</strong> +91-98765-43210<br>📧 <strong>Email:</strong> info@paradisenuts.com<br><br>Or use our <a href='https://paradise-nuts.vercel.app/contact.html' target='_blank'>Contact Form</a> and mention your bulk requirement."},{id:'gifting',weight:8,patterns:['gift','hamper','present','occasion','diwali','eid','wedding','festival','corporate gift','festive','gifting','gift pack','gift box','christmas','anniversary'],answer:"Premium dry fruits make the most thoughtful and elegant gifts 🎁<br><br>Paradise Nuts products are perfect for:<br><br>✨ Festive hampers (Diwali, Eid, Christmas)<br>💍 Wedding favours & return gifts<br>🏢 Corporate gifting<br>🎂 Special occasions & celebrations<br><br>For gift packaging or custom hamper enquiries, contact us at <strong>info@paradisenuts.com</strong>."},{id:'price',weight:7,patterns:['price','prices','pricing','cost','rate ','how much','cheap','expensive','affordable','discount','deal','offer'],answer:"For the latest pricing on our premium nuts and dried fruits, please visit our <a href='https://paradise-nuts.vercel.app/catalog.html' target='_blank'>Shop</a> where all current prices are listed 💰<br><br>For special bulk or wholesale pricing, contact us at <strong>info@paradisenuts.com</strong> or <strong>+91-98765-43210</strong>."},{id:'shipping',weight:7,patterns:['shipping','delivery','deliver','dispatch','courier','ship','how long','how many days','track','tracking','express','arrive','when will','transit'],answer:"For up-to-date shipping and delivery information, please check our <strong>Shipping Policy</strong> on the website, or contact our team 🚚<br><br>📞 <strong>+91-98765-43210</strong><br>📧 <strong>info@paradisenuts.com</strong><br><br>We'll be happy to share delivery timelines and available options for your area."},{id:'returns',weight:7,patterns:['return','refund','exchange','replace','replacement','complaint','damaged','wrong item','cancel','cancellation','money back'],answer:"We want you to be completely happy with every Paradise Nuts purchase 😊<br><br>For returns, refunds, or any product concerns, please reach our team:<br><br>📞 <strong>+91-98765-43210</strong><br>📧 <strong>info@paradisenuts.com</strong><br><br>You can also refer to our <strong>Returns & Refunds Policy</strong> on the website."},{id:'nutrition',weight:6,patterns:['nutrition','nutritious','healthy','health benefit','protein','calories','calorie','vitamin','mineral','good for','benefit'],answer:"Dry fruits and nuts are among nature's most nutritious foods 🌿<br><br>They are naturally rich in healthy fats, proteins, fibre, vitamins, and minerals — making them a great daily snack for all ages.<br><br>For specific nutritional details, please check the product listing in our <a href='https://paradise-nuts.vercel.app/catalog.html' target='_blank'>Shop</a> or contact us at <strong>info@paradisenuts.com</strong>."},{id:'about',weight:7,patterns:['about','who are you','paradise nuts','about paradise','brand','company','story','mission','vision','founded','since when','tell me about'],answer:"<strong>Paradise Nuts</strong> — <em>Pure Bliss in Every Bite</em> 🌰<br><br>We source the finest premium dry fruits and nuts globally, with an unwavering focus on:<br><br>✅ 100% Authentic products<br>🌾 Farm-fresh direct sourcing<br>🔒 A secure, trustworthy shopping experience<br><br>Our range covers almonds, cashews, pistachios, figs, raisins and more.<br><br>👉 <a href='https://paradise-nuts.vercel.app' target='_blank'>Visit paradise-nuts.vercel.app</a>"},{id:'thanks',weight:5,patterns:['thank you','thankyou','thanks','appreciate','helpful','great help','awesome','wonderful','perfect','brilliant'],answer:"You're most welcome! 😊 It's my pleasure to help.<br><br>If you have any more questions about Paradise Nuts, feel free to ask anytime. Happy shopping! 🌰✨"},{id:'bye',weight:5,patterns:['bye','goodbye','good bye','see you','see ya','later','take care',"that's all",'nothing else','no more'],answer:"Thank you for visiting Paradise Nuts! 🌰<br><br>Have a wonderful day, and enjoy the <em>Pure Bliss in Every Bite</em>. Come back anytime! 😊"}];
+
+window.NUTTY_QUICK_REPLIES=[{label:'🌰 Products',text:'What products do you offer?'},{label:'🛒 How to Order',text:'How do I place an order?'},{label:'📦 Bulk Orders',text:'Do you offer bulk orders?'},{label:'🎁 Gifting',text:'Are your products good for gifting?'},{label:'📞 Contact',text:'How can I contact Paradise Nuts?'},{label:'📍 Location',text:'Where is Paradise Nuts located?'},{label:'✅ Quality',text:'Are your products authentic and fresh?'},{label:'🚚 Delivery',text:'What are your delivery options?'}];
+</script>
+
+<script>
+/* ── Nutty Singh Widget (inlined for preview) ── */
+(function(){'use strict';if(window.__NuttySinghLoaded)return;window.__NuttySinghLoaded=true;var CFG=Object.assign({brandName:'Paradise Nuts',shopUrl:'https://paradise-nuts.vercel.app/catalog.html',contactUrl:'https://paradise-nuts.vercel.app/contact.html',apiUrl:'',apiKey:'',debug:false},window.NUTTY_SINGH_CONFIG||{});var SVG_ALMOND='<svg viewBox="0 0 64 64" aria-hidden="true" focusable="false"><path d="M32 6C22 16 14 28 14 40c0 11 8 18 18 18s18-7 18-18C50 28 42 16 32 6Z" fill="currentColor"/><path d="M32 14c-6 8-10 17-10 26" stroke="#fff" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.55"/></svg>';var SVG_SEND='<svg viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false"><path d="M22 2L11 13" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><path d="M22 2L15 22L11 13L2 9L22 2Z" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>';function timeNow(){var d=new Date(),h=d.getHours(),m=d.getMinutes(),ap=h>=12?'PM':'AM';h=h%12||12;return h+':'+(m<10?'0'+m:m)+' '+ap;}function buildWidget(){var el=document.createElement('div');el.id='ns-chatbot-widget';el.innerHTML='<button class="ns-chatbot-launcher" id="ns-chatbot-launcher" aria-label="Chat with Nutty Singh" aria-expanded="false" aria-controls="ns-chatbot-panel"><span class="ns-chatbot-launcher-tooltip">Chat with Nutty Singh</span>'+SVG_ALMOND+'</button><div class="ns-chatbot-panel" id="ns-chatbot-panel" role="dialog" aria-modal="true" aria-label="Nutty Singh Chat" tabindex="-1"><div class="ns-chatbot-header"><div class="ns-chatbot-header-left"><div class="ns-chatbot-avatar" aria-hidden="true">'+SVG_ALMOND+'</div><div class="ns-chatbot-header-info"><div class="ns-chatbot-name">Nutty Singh</div><div class="ns-chatbot-subtitle">Paradise Nuts Assistant</div><div class="ns-chatbot-status"><div class="ns-chatbot-status-dot"></div><span class="ns-chatbot-status-text">Online</span></div></div></div><div class="ns-chatbot-header-actions"><button class="ns-chatbot-header-btn" id="ns-chatbot-minimize" aria-label="Minimise">&#8722;</button><button class="ns-chatbot-header-btn" id="ns-chatbot-close" aria-label="Close">&#215;</button></div></div><div class="ns-chatbot-messages" id="ns-chatbot-messages" role="log" aria-live="polite"><div class="ns-chatbot-date-chip">Today</div></div><div class="ns-chatbot-quick-replies" id="ns-chatbot-quick-replies"></div><div class="ns-chatbot-input-area"><label class="ns-sr-only" for="ns-chatbot-input">Type your message</label><input class="ns-chatbot-input" id="ns-chatbot-input" type="text" placeholder="Ask me anything…" autocomplete="off" maxlength="300"/><button class="ns-chatbot-send" id="ns-chatbot-send" aria-label="Send" disabled>'+SVG_SEND+'</button></div><div class="ns-chatbot-footer"><span>'+CFG.brandName+'</span> &middot; Powered by Nutty Singh</div></div>';document.body.appendChild(el);}function findAnswer(t){var kb=window.NUTTY_KNOWLEDGE_BASE;if(!kb||!kb.length)return null;var n=t.toLowerCase().trim(),best=null,score=0;for(var i=0;i<kb.length;i++){var e=kb[i],s=0,w=e.weight||1;for(var j=0;j<e.patterns.length;j++){var p=e.patterns[j].toLowerCase();if(n.indexOf(p)!==-1)s+=p.length*w;}if(s>score){score=s;best=e;}}return score>0?best.answer:null;}var FALLBACK="I'm sorry, I don't have a confirmed answer for that right now. 🙏<br><br>For accurate information, please reach out to the Paradise Nuts team:<br><br>📞 <strong>+91-98765-43210</strong><br>📧 <strong>info@paradisenuts.com</strong><br><br>Or visit our <a href='"+CFG.contactUrl+"' target='_blank'>Contact Page</a>. We'll be happy to help!";var isOpen=false,isTyping=false,typingTimer=null;var $l,$p,$m,$q,$i,$s,$c,$mn;function openPanel(){isOpen=true;$p.classList.add('ns-visible');$l.classList.add('ns-open');$l.setAttribute('aria-expanded','true');$p.setAttribute('aria-hidden','false');setTimeout(function(){$i.focus();scrollBot(false);},350);}function closePanel(){isOpen=false;$p.classList.remove('ns-visible');$l.classList.remove('ns-open');$l.setAttribute('aria-expanded','false');$p.setAttribute('aria-hidden','true');$l.focus();}function togglePanel(){isOpen?closePanel():openPanel();}function scrollBot(s){$m.scrollTo({top:$m.scrollHeight,behavior:s?'smooth':'auto'});}function renderWelcome(){var c=document.createElement('div');c.className='ns-chatbot-welcome-card';c.innerHTML='<span class="ns-wc-icon">🌰</span><div class="ns-wc-title">Namaste! I\'m Nutty Singh</div><div class="ns-wc-body">Your friendly <strong>Paradise Nuts</strong> assistant.<br>Ask me about products, ordering, gifting, or anything else!</div>';$m.appendChild(c);renderChips();}function renderChips(){var chips=window.NUTTY_QUICK_REPLIES||[];$q.innerHTML='';chips.forEach(function(ch){var b=document.createElement('button');b.className='ns-chatbot-chip';b.textContent=ch.label;b.setAttribute('aria-label','Quick reply: '+ch.text);b.addEventListener('click',function(){sendMessage(ch.text);$q.innerHTML='';});$q.appendChild(b);});}function appendMsg(html,role){var row=document.createElement('div');row.className='ns-chatbot-msg-row ns-'+role;if(role==='bot'){var av=document.createElement('div');av.className='ns-chatbot-msg-avatar';av.setAttribute('aria-hidden','true');av.innerHTML=SVG_ALMOND;row.appendChild(av);}var bub=document.createElement('div');bub.className='ns-chatbot-bubble';if(role==='bot')bub.innerHTML=html;else bub.textContent=html;var ts=document.createElement('div');ts.className='ns-chatbot-timestamp';ts.textContent=timeNow();var wr=document.createElement('div');wr.style.cssText='display:flex;flex-direction:column;max-width:82%';wr.appendChild(bub);wr.appendChild(ts);row.appendChild(wr);$m.appendChild(row);requestAnimationFrame(function(){scrollBot(true);});}function showTyping(){if(isTyping)return;isTyping=true;var row=document.createElement('div');row.className='ns-chatbot-typing';row.id='ns-chatbot-typing';var av=document.createElement('div');av.className='ns-chatbot-msg-avatar';av.setAttribute('aria-hidden','true');av.innerHTML=SVG_ALMOND;var bub=document.createElement('div');bub.className='ns-chatbot-typing-bubble';for(var i=0;i<3;i++){var d=document.createElement('div');d.className='ns-chatbot-typing-dot';bub.appendChild(d);}row.appendChild(av);row.appendChild(bub);$m.appendChild(row);scrollBot(true);}function hideTyping(){var el=document.getElementById('ns-chatbot-typing');if(el)el.parentNode.removeChild(el);isTyping=false;}function sendMessage(text){text=(text||'').trim();if(!text)return;appendMsg(text,'user');$i.value='';$s.disabled=true;$q.innerHTML='';var delay=650+Math.random()*450;setTimeout(function(){showTyping();var rDelay=700+Math.min(text.length*18,900);if(typingTimer)clearTimeout(typingTimer);typingTimer=setTimeout(function(){hideTyping();var ans=findAnswer(text)||FALLBACK;appendMsg(ans,'bot');},rDelay);},delay);}function init(){buildWidget();$l=document.getElementById('ns-chatbot-launcher');$p=document.getElementById('ns-chatbot-panel');$m=document.getElementById('ns-chatbot-messages');$q=document.getElementById('ns-chatbot-quick-replies');$i=document.getElementById('ns-chatbot-input');$s=document.getElementById('ns-chatbot-send');$c=document.getElementById('ns-chatbot-close');$mn=document.getElementById('ns-chatbot-minimize');$p.setAttribute('aria-hidden','true');renderWelcome();$l.addEventListener('click',togglePanel);$c.addEventListener('click',closePanel);$mn.addEventListener('click',closePanel);$s.addEventListener('click',function(){sendMessage($i.value);});$i.addEventListener('input',function(){$s.disabled=!$i.value.trim();});$i.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();if($i.value.trim())sendMessage($i.value);}});document.addEventListener('keydown',function(e){if(e.key==='Escape'&&isOpen)closePanel();});document.addEventListener('click',function(e){if(!isOpen)return;var w=document.getElementById('ns-chatbot-widget');if(w&&!w.contains(e.target))closePanel();});}if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',init);}else{init();}})();
+</script>
+
+</body>
+</html>
